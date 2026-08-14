@@ -4,7 +4,7 @@ Run **LTX-2.5 22B Distilled NVFP4** on a free Kaggle T4 GPU using Wan2GP.
 
 This notebook is designed to keep the large model files in `/tmp` instead of `/kaggle/working`, helping avoid filling Kaggle's working disk.
 
-**Full video tutorial:** [https://youtu.be/h0G0GlE-7zI?si=EvDqm9dx7WiZmPMa](https://youtu.be/h0G0GlE-7zI?si=EvDqm9dx7WiZmPMa)
+**Full video tutorial:** https://youtu.be/h0G0GlE-7zI
 
 ## What this uses
 
